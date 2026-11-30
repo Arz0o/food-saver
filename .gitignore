@@ -1,0 +1,4 @@
+users.json
+inventory.json
+__pycache__/
+*.pyc
